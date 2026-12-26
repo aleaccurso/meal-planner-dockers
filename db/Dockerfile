@@ -1,5 +1,5 @@
 # Use the official PostgreSQL image
-FROM postgres:15
+FROM postgres:19
 
 # Build arg for port (PostgreSQL default is 5432)
 ARG DB_PORT
